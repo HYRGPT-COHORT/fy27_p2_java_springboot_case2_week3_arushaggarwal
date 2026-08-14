@@ -1,0 +1,26 @@
+# Maven
+target/
+
+# Java
+*.class
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Environment and secrets
+.env
+*.properties.local
+*.yml.local
+
+# OS files
+.DS_Store
+Thumbs.db
